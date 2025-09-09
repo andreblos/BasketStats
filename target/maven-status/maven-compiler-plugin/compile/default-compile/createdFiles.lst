@@ -1,0 +1,7 @@
+com\inflowia\basketstats\entities\Game.class
+com\inflowia\basketstats\entities\BoxScore.class
+com\inflowia\basketstats\entities\Team.class
+com\inflowia\basketstats\entities\Player.class
+com\inflowia\basketstats\entities\enums\GameStatus.class
+com\inflowia\basketstats\config\JaxrsConfig.class
+com\inflowia\basketstats\entities\enums\Position.class
