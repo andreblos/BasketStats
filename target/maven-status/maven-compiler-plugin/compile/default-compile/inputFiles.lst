@@ -1,7 +1,12 @@
 C:\Users\Andre\IdeaProjects\BasketStats\basketstats\src\main\java\com\inflowia\basketstats\entities\Game.java
 C:\Users\Andre\IdeaProjects\BasketStats\basketstats\src\main\java\com\inflowia\basketstats\entities\Team.java
+C:\Users\Andre\IdeaProjects\BasketStats\basketstats\src\main\java\com\inflowia\basketstats\config\DataSourceConfig.java
 C:\Users\Andre\IdeaProjects\BasketStats\basketstats\src\main\java\com\inflowia\basketstats\entities\enums\Position.java
 C:\Users\Andre\IdeaProjects\BasketStats\basketstats\src\main\java\com\inflowia\basketstats\config\JaxrsConfig.java
+C:\Users\Andre\IdeaProjects\BasketStats\basketstats\src\main\java\com\inflowia\basketstats\repositories\TeamRepository.java
+C:\Users\Andre\IdeaProjects\BasketStats\basketstats\src\main\java\com\inflowia\basketstats\services\ScheduleService.java
 C:\Users\Andre\IdeaProjects\BasketStats\basketstats\src\main\java\com\inflowia\basketstats\entities\Player.java
+C:\Users\Andre\IdeaProjects\BasketStats\basketstats\src\main\java\com\inflowia\basketstats\api\TeamResource.java
 C:\Users\Andre\IdeaProjects\BasketStats\basketstats\src\main\java\com\inflowia\basketstats\entities\enums\GameStatus.java
 C:\Users\Andre\IdeaProjects\BasketStats\basketstats\src\main\java\com\inflowia\basketstats\entities\BoxScore.java
+C:\Users\Andre\IdeaProjects\BasketStats\basketstats\src\main\java\com\inflowia\basketstats\services\StandingService.java

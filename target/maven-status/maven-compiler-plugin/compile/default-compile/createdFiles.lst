@@ -1,7 +1,12 @@
 com\inflowia\basketstats\entities\Game.class
 com\inflowia\basketstats\entities\BoxScore.class
 com\inflowia\basketstats\entities\Team.class
+com\inflowia\basketstats\services\StandingService.class
+com\inflowia\basketstats\repositories\TeamRepository.class
+com\inflowia\basketstats\config\JaxrsConfig.class
+com\inflowia\basketstats\services\ScheduleService.class
 com\inflowia\basketstats\entities\Player.class
 com\inflowia\basketstats\entities\enums\GameStatus.class
-com\inflowia\basketstats\config\JaxrsConfig.class
+com\inflowia\basketstats\api\TeamResource.class
+com\inflowia\basketstats\config\DataSourceConfig.class
 com\inflowia\basketstats\entities\enums\Position.class
