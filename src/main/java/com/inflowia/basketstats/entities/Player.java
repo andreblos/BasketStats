@@ -17,6 +17,7 @@ public class Player {
 
     private LocalDate birthDate;
     private Integer height; // in cm
+    private Integer number;
 
     @Enumerated(EnumType.STRING)
     private Position position;
@@ -85,4 +86,26 @@ public class Player {
         Player other = (Player) obj;
         return id != null && Objects.equals(id, other.id);
     }
+
+    /**
+     * @param id the id to set
+     */
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    /**
+     * @return Integer return the number
+     */
+    public Integer getNumber() {
+        return number;
+    }
+
+    /**
+     * @param number the number to set
+     */
+    public void setNumber(Integer number) {
+        this.number = number;
+    }
+
 }
